@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Slant Updates for Apple silicon</title>
+    <link>https://oorjitsethi.github.io/slant-updates/arm64/appcast.xml</link>
+    <description>Slant updates for macOS</description>
+    <item>
+      <title>Slant 1.2.3</title>
+      <description>Restores Sign in with Google on Mac.</description>
+      <sparkle:version>1.2.3</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <enclosure url="https://github.com/OorjitSethi/slant-updates/releases/download/v1.2.3/Slant-1.2.3-arm64.zip" length="127441586" type="application/octet-stream" sparkle:edSignature="Es/3MZ+k8u4imnVluw8Th42cJN9fuSVn7LppZBXDZMWqh2n8mqF+X6LB7/XYPh63IjCICNcoRaZQrktAHNDEBQ==" />
+    </item>
+  </channel>
+</rss>
