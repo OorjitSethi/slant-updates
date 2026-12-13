@@ -5,6 +5,15 @@
     <link>https://oorjitsethi.github.io/slant-updates/arm64/appcast.xml</link>
     <description>Slant updates for macOS</description>
     <item>
+      <title>Slant 1.2.4</title>
+      <description>Cloud AI works out of the box (asks before any mail leaves your Mac), the current mailbox shows in the top bar, safer drafts across accounts, and offline dictation fixes.</description>
+      <pubDate>Sun, 13 Dec 2026 21:26:58 GMT</pubDate>
+      <sparkle:version>1.2.4</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/OorjitSethi/slant-updates/releases/download/v1.2.4/Slant-1.2.4-arm64.zip" length="138169644" type="application/octet-stream" sparkle:edSignature="WYzH6LzGqGbKHlE9tBnWmaX64oWvHLgr0AKkY0ZPOkeqLoBZ3+l+L6pnYGZbduk/wz3Uyr+lw4oZsxK7mW5hAw==" />
+    </item>
+    <item>
       <title>Slant 1.2.3</title>
       <description>Restores Sign in with Google on Mac.</description>
       <sparkle:version>1.2.3</sparkle:version>
