@@ -5,6 +5,15 @@
     <link>https://oorjitsethi.github.io/slant-updates/arm64/appcast.xml</link>
     <description>Slant updates for macOS</description>
     <item>
+      <title>Slant 1.2.9</title>
+      <description>Microsoft accounts can now let Microsoft send scheduled mail on time, even when your Mac is off.</description>
+      <pubDate>Mon, 14 Dec 2026 19:57:01 GMT</pubDate>
+      <sparkle:version>1.2.9</sparkle:version>
+      <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/OorjitSethi/slant-updates/releases/download/v1.2.9/Slant-1.2.9-arm64.zip" length="139682521" type="application/octet-stream" sparkle:edSignature="s652BK3vWOyAQ3KOK94/SBrG4gRDG6I2huPjb/fqcdEACpymBy5xOpfUF6sdi0LsbUFTsZJTwTeGxHhAGy1TCg==" />
+    </item>
+    <item>
       <title>Slant 1.2.8</title>
       <description>Slant opens on a sign-in screen instead of demo mail (the demo inbox is still in the sidebar). Scheduled messages tell you if they went out late because your Mac was asleep.</description>
       <pubDate>Mon, 14 Dec 2026 19:42:21 GMT</pubDate>
