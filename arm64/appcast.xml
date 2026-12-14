@@ -5,6 +5,15 @@
     <link>https://oorjitsethi.github.io/slant-updates/arm64/appcast.xml</link>
     <description>Slant updates for macOS</description>
     <item>
+      <title>Slant 1.2.8</title>
+      <description>Slant opens on a sign-in screen instead of demo mail (the demo inbox is still in the sidebar). Scheduled messages tell you if they went out late because your Mac was asleep.</description>
+      <pubDate>Mon, 14 Dec 2026 19:42:21 GMT</pubDate>
+      <sparkle:version>1.2.8</sparkle:version>
+      <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/OorjitSethi/slant-updates/releases/download/v1.2.8/Slant-1.2.8-arm64.zip" length="139675698" type="application/octet-stream" sparkle:edSignature="AlddURpL7FNeHY1qHdDR0v6pTzfCV+FFbadLVIDRzeL5Ke2GWdPFjfBcGhg1HxrntL0oXydeZro8Y0sjrdQqBA==" />
+    </item>
+    <item>
       <title>Slant 1.2.7</title>
       <description>Cleaner layout for the beta terms and privacy notice.</description>
       <pubDate>Mon, 14 Dec 2026 19:24:21 GMT</pubDate>
