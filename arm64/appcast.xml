@@ -5,6 +5,15 @@
     <link>https://oorjitsethi.github.io/slant-updates/arm64/appcast.xml</link>
     <description>Slant updates for macOS</description>
     <item>
+      <title>Slant 1.2.5</title>
+      <description>First signed and notarized beta build. Sign in with Google uses Slant's own Google project.</description>
+      <pubDate>Mon, 14 Dec 2026 04:38:46 GMT</pubDate>
+      <sparkle:version>1.2.5</sparkle:version>
+      <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/OorjitSethi/slant-updates/releases/download/v1.2.5/Slant-1.2.5-arm64.zip" length="139669278" type="application/octet-stream" sparkle:edSignature="UEtkMs1NI1DEFNrsSLIqod2jAicFAMFddY4oQDcfr4ZKm1v+99SIl7byAyZy5LTNQaDIxB+7xDVeh7/R3B/nCw==" />
+    </item>
+    <item>
       <title>Slant 1.2.4</title>
       <description>Cloud AI works out of the box (asks before any mail leaves your Mac), the current mailbox shows in the top bar, safer drafts across accounts, and offline dictation fixes.</description>
       <pubDate>Sun, 13 Dec 2026 21:26:58 GMT</pubDate>
